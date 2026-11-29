@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="vi">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>Bài 029 - Đếm ngược sự kiện</title>
+		<link rel="stylesheet" href="style.css" />
+	</head>
+	<body class="site">
+		<main data-app class="app">
+			<h1 class="title">Đếm ngược sự kiện</h1>
+			<p class="intro">Thêm sự kiện, xem còn bao lâu nữa. Dữ liệu được lưu trong trình duyệt.</p>
+			<form data-form novalidate class="form">
+				<input type="text" name="title" maxlength="40" placeholder="Tên sự kiện" aria-label="Tên sự kiện" class="field" />
+				<input type="datetime-local" name="when" aria-label="Thời điểm diễn ra" class="field" />
+				<button type="submit" class="add">Thêm sự kiện</button>
+			</form>
+			<p data-error aria-live="polite" class="error"></p>
+			<p data-empty hidden class="empty">Chưa có sự kiện nào. Hãy thêm một sự kiện ở trên.</p>
+			<ul data-list class="list"></ul>
+			<template data-item-template>
+				<li data-item class="item">
+					<h2 data-title class="item-title"></h2>
+					<p data-when class="item-when"></p>
+					<p data-remaining class="item-remaining"></p>
+					<p data-relative class="item-relative"></p>
+					<button type="button" data-remove class="remove">Xoá</button>
+				</li>
+			</template>
+		</main>
+		<script src="script.js"></script>
+	</body>
+</html>

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="vi">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>Bài 029 - Đếm ngược sự kiện</title>
+		<link rel="stylesheet" href="../../build/tailwind.css" />
+	</head>
+	<body class="min-h-screen bg-linear-to-br from-rose-950 to-orange-900 p-4 font-sans text-white">
+		<main data-app class="mx-auto max-w-2xl">
+			<h1 class="text-xl font-bold">Đếm ngược sự kiện</h1>
+			<p class="mt-1 text-sm text-orange-100">Thêm sự kiện, xem còn bao lâu nữa. Dữ liệu được lưu trong trình duyệt.</p>
+			<form data-form novalidate class="mt-4 grid gap-3 rounded-2xl bg-white/10 p-4">
+				<input type="text" name="title" maxlength="40" placeholder="Tên sự kiện" aria-label="Tên sự kiện" class="w-full rounded-lg bg-white/90 px-3 py-2 text-sm text-slate-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white" />
+				<input type="datetime-local" name="when" aria-label="Thời điểm diễn ra" class="w-full rounded-lg bg-white/90 px-3 py-2 text-sm text-slate-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white" />
+				<button type="submit" class="cursor-pointer rounded-lg bg-amber-400 px-4 py-2 text-sm font-semibold text-amber-950 transition-transform hover:-translate-y-0.5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white motion-reduce:transition-none">Thêm sự kiện</button>
+			</form>
+			<p data-error aria-live="polite" class="mt-2 min-h-5 text-sm text-rose-200"></p>
+			<p data-empty hidden class="mt-4 text-sm text-orange-100">Chưa có sự kiện nào. Hãy thêm một sự kiện ở trên.</p>
+			<ul data-list class="mt-4 grid gap-3"></ul>
+			<template data-item-template>
+				<li data-item class="group relative rounded-2xl bg-white/10 p-4 inset-ring-1 inset-ring-white/20">
+					<h2 data-title class="pr-16 text-lg font-semibold"></h2>
+					<p data-when class="text-xs text-orange-100"></p>
+					<p data-remaining class="mt-2 text-2xl font-bold tabular-nums"></p>
+					<p data-relative class="text-sm text-orange-100"></p>
+					<button type="button" data-remove class="absolute top-3 right-3 cursor-pointer rounded-md px-2 py-1 text-xs text-orange-100 hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">Xoá</button>
+				</li>
+			</template>
+		</main>
+		<script src="script.js"></script>
+	</body>
+</html>
