@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="vi">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>Bài 030 - Quản lý tệp chuột phải</title>
+		<link rel="stylesheet" href="../../build/tailwind.css" />
+	</head>
+	<body class="min-h-screen bg-slate-800 pb-14 font-sans text-slate-100">
+		<header class="sticky top-0 z-30 bg-slate-900/90 px-4 py-3 backdrop-blur-md">
+			<h1 class="text-lg font-bold">Quản lý tệp</h1>
+			<p data-count aria-live="polite" class="text-xs text-slate-400"></p>
+		</header>
+		<main data-app class="mx-auto max-w-2xl p-4">
+			<section class="overflow-clip rounded-2xl bg-slate-900/60">
+				<ul data-list role="listbox" aria-label="Danh sách tệp" class="divide-y divide-white/10"></ul>
+				<div data-menu role="menu" aria-label="Thao tác với tệp" class="invisible w-48 rounded-xl bg-slate-900 p-1 text-sm opacity-0 shadow-xl inset-ring-1 inset-ring-white/15 transition-opacity duration-150 data-open:visible data-open:opacity-100 motion-reduce:transition-none">
+					<button type="button" role="menuitem" data-action="pin" class="block w-full cursor-pointer rounded-lg px-3 py-2 text-left hover:bg-white/10 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-sky-300">Ghim lên đầu</button>
+					<button type="button" role="menuitem" data-action="duplicate" class="block w-full cursor-pointer rounded-lg px-3 py-2 text-left hover:bg-white/10 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-sky-300">Nhân đôi</button>
+					<button type="button" role="menuitem" data-action="delete" class="block w-full cursor-pointer rounded-lg px-3 py-2 text-left text-rose-300 hover:bg-white/10 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-sky-300">Xoá</button>
+				</div>
+			</section>
+			<template data-row-template>
+				<li data-file role="option" aria-selected="false" tabindex="0" class="group flex cursor-pointer items-center gap-3 px-4 py-3 select-none outline-none hover:bg-white/5 focus-visible:bg-white/10 focus-visible:inset-ring-2 focus-visible:inset-ring-sky-300 data-selected:bg-sky-500/20">
+					<span aria-hidden="true" class="hidden group-data-pinned:inline">📌</span>
+					<span class="grid min-w-0">
+						<span data-name class="truncate text-sm"></span>
+						<span data-meta class="text-xs text-slate-400"></span>
+					</span>
+				</li>
+			</template>
+		</main>
+		<footer class="fixed inset-x-0 bottom-0 z-30 border-t border-white/10 bg-slate-900 px-4 py-3 text-xs text-slate-300">Chuột phải vào một tệp, hoặc chọn tệp rồi nhấn Shift + F10.</footer>
+		<script src="script.js"></script>
+	</body>
+</html>

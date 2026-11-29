@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="vi">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>Bài 030 - Quản lý tệp chuột phải</title>
+		<link rel="stylesheet" href="style.css" />
+	</head>
+	<body class="site">
+		<header class="topbar">
+			<h1 class="title">Quản lý tệp</h1>
+			<p data-count aria-live="polite" class="count"></p>
+		</header>
+		<main data-app class="app">
+			<section class="files">
+				<ul data-list role="listbox" aria-label="Danh sách tệp" class="list"></ul>
+				<div data-menu role="menu" aria-label="Thao tác với tệp" class="menu">
+					<button type="button" role="menuitem" data-action="pin" class="menu-item">Ghim lên đầu</button>
+					<button type="button" role="menuitem" data-action="duplicate" class="menu-item">Nhân đôi</button>
+					<button type="button" role="menuitem" data-action="delete" class="menu-item danger">Xoá</button>
+				</div>
+			</section>
+			<template data-row-template>
+				<li data-file role="option" aria-selected="false" tabindex="0" class="row">
+					<span aria-hidden="true" class="pin-mark">📌</span>
+					<span class="row-text">
+						<span data-name class="row-name"></span>
+						<span data-meta class="row-meta"></span>
+					</span>
+				</li>
+			</template>
+		</main>
+		<footer class="statusbar">Chuột phải vào một tệp, hoặc chọn tệp rồi nhấn Shift + F10.</footer>
+		<script src="script.js"></script>
+	</body>
+</html>
