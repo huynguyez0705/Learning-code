@@ -1,0 +1,147 @@
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+}
+
+button,
+input {
+	font: inherit;
+	color: inherit;
+}
+
+button {
+	background: none;
+	border: 0;
+	cursor: pointer;
+}
+
+ol {
+	list-style: none;
+}
+
+h1 {
+	font-size: inherit;
+	font-weight: inherit;
+}
+
+.site {
+	min-height: 100vh;
+	padding: 16px;
+	font-family: ui-sans-serif, system-ui, sans-serif;
+	line-height: 1.5;
+	color: #ffffff;
+	background: linear-gradient(to bottom, #1e1b4b, #0f172a);
+}
+
+.stage {
+	margin: 0 auto;
+	max-width: 672px;
+}
+
+.title {
+	font-size: 20px;
+	line-height: 28px;
+	font-weight: 700;
+}
+
+.song {
+	margin-top: 4px;
+	font-size: 14px;
+	line-height: 20px;
+	color: #c7d2fe;
+}
+
+.lines {
+	margin-top: 24px;
+	display: grid;
+	gap: 12px;
+	padding-bottom: 96px;
+}
+
+.jump {
+	width: 100%;
+	border-radius: 12px;
+	padding: 12px 16px;
+	text-align: left;
+	font-size: 24px;
+	line-height: 1.375;
+	font-weight: 700;
+	opacity: 0.6;
+	transition: opacity 150ms, background-color 150ms;
+}
+
+.jump:hover {
+	background: rgb(255 255 255 / 0.05);
+}
+
+.line[data-active] .jump {
+	background: rgb(255 255 255 / 0.1);
+	opacity: 1;
+}
+
+.line[data-done] .jump {
+	opacity: 0.8;
+}
+
+.jump:focus-visible,
+.play:focus-visible {
+	outline: 2px solid #ffffff;
+	outline-offset: 2px;
+}
+
+.fill {
+	background-image: linear-gradient(to right, #fbbf24 var(--pct, 0%), #94a3b8 var(--pct, 0%));
+	-webkit-background-clip: text;
+	background-clip: text;
+	color: transparent;
+}
+
+.player {
+	position: sticky;
+	bottom: 16px;
+	margin-top: 24px;
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	border-radius: 16px;
+	background: rgb(255 255 255 / 0.1);
+	padding: 12px;
+	backdrop-filter: blur(12px);
+}
+
+.play {
+	border-radius: 8px;
+	background: #fbbf24;
+	padding: 8px 16px;
+	font-size: 14px;
+	line-height: 20px;
+	font-weight: 600;
+	color: #451a03;
+}
+
+.play[aria-pressed="true"] {
+	background: #fde68a;
+}
+
+.seek {
+	min-width: 0;
+	flex: 1 1 0%;
+	accent-color: #fbbf24;
+}
+
+.clock {
+	font-size: 14px;
+	line-height: 20px;
+	white-space: nowrap;
+	font-variant-numeric: tabular-nums;
+	color: #c7d2fe;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.jump {
+		transition: none;
+	}
+}

@@ -26,6 +26,7 @@ Trong `daily-css-js` cần có thêm:
 
 ## Danh sách bài
 
+- [Bài 031: Karaoke lời bài hát, requestAnimationFrame, performance.now và chữ gradient](bai-031-karaoke-loi-bai-hat/bai-031-karaoke-loi-bai-hat.md)
 - [Bài 030: Quản lý tệp với menu chuột phải, contextmenu và bẫy lớp xếp chồng](bai-030-quan-ly-tep-chuot-phai/bai-030-quan-ly-tep-chuot-phai.md)
 - [Bài 029: Đếm ngược sự kiện, Date, setInterval và Intl.RelativeTimeFormat](bai-029-dem-nguoc-su-kien/bai-029-dem-nguoc-su-kien.md)
 - [Bài 028: Thẻ đeo hội thảo kính mờ, nghiêng 3D, ánh sáng theo chuột và form xem trước trực tiếp](bai-028-the-deo-hoi-thao/bai-028-the-deo-hoi-thao.md)

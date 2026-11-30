@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="vi">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>Bài 031 - Karaoke lời bài hát</title>
+		<link rel="stylesheet" href="style.css" />
+	</head>
+	<body class="site">
+		<main data-app class="stage">
+			<h1 class="title">Karaoke: Chuyến tàu sớm</h1>
+			<p class="song">Lời tự viết cho bài tập. Bấm vào một dòng để nhảy tới đó.</p>
+			<ol data-lines aria-label="Lời bài hát" class="lines"></ol>
+			<div class="player">
+				<button type="button" data-toggle aria-pressed="false" class="play">Phát</button>
+				<input type="range" data-seek min="0" max="32" step="0.1" value="0" aria-label="Tua bài hát" class="seek" />
+				<output data-clock class="clock">0:00 / 0:32</output>
+			</div>
+			<template data-line-template>
+				<li data-line class="line">
+					<button type="button" data-jump class="jump"><span data-fill class="fill"></span></button>
+				</li>
+			</template>
+		</main>
+		<script src="script.js"></script>
+	</body>
+</html>
