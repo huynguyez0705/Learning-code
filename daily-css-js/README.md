@@ -26,6 +26,7 @@ Trong `daily-css-js` cần có thêm:
 
 ## Danh sách bài
 
+- [Bài 032: Bảng đèn nhà thông minh, matchMedia, localStorage và bóng phát sáng](bai-032-bang-den-nha-thong-minh/bai-032-bang-den-nha-thong-minh.md)
 - [Bài 031: Karaoke lời bài hát, requestAnimationFrame, performance.now và chữ gradient](bai-031-karaoke-loi-bai-hat/bai-031-karaoke-loi-bai-hat.md)
 - [Bài 030: Quản lý tệp với menu chuột phải, contextmenu và bẫy lớp xếp chồng](bai-030-quan-ly-tep-chuot-phai/bai-030-quan-ly-tep-chuot-phai.md)
 - [Bài 029: Đếm ngược sự kiện, Date, setInterval và Intl.RelativeTimeFormat](bai-029-dem-nguoc-su-kien/bai-029-dem-nguoc-su-kien.md)

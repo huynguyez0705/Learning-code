@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="vi">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>Bài 032 - Bảng đèn nhà thông minh</title>
+		<link rel="stylesheet" href="../../build/tailwind.css" />
+	</head>
+	<body>
+		<main data-app data-theme="light" class="group min-h-screen bg-slate-100 text-slate-900 transition-colors data-[theme=dark]:bg-slate-900 data-[theme=dark]:text-slate-100 motion-reduce:transition-none">
+			<div class="mx-auto max-w-3xl p-6">
+				<header class="mb-8 flex flex-wrap items-start justify-between gap-4">
+					<div>
+						<h1 class="text-2xl font-bold">Đèn trong nhà</h1>
+						<p data-summary aria-live="polite" class="mt-1 text-sm text-slate-500 tabular-nums group-data-[theme=dark]:text-slate-400">Đang bật 0 / 4 đèn</p>
+					</div>
+					<div role="group" aria-label="Giao diện" class="flex gap-1 rounded-xl bg-slate-200 p-1 group-data-[theme=dark]:bg-slate-800">
+						<button type="button" data-theme-choice="light" aria-pressed="false" class="cursor-pointer rounded-lg px-3 py-1.5 text-sm font-medium opacity-70 aria-pressed:bg-amber-400 aria-pressed:text-amber-950 aria-pressed:opacity-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-500">Sáng</button>
+						<button type="button" data-theme-choice="dark" aria-pressed="false" class="cursor-pointer rounded-lg px-3 py-1.5 text-sm font-medium opacity-70 aria-pressed:bg-amber-400 aria-pressed:text-amber-950 aria-pressed:opacity-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-500">Tối</button>
+						<button type="button" data-theme-choice="system" aria-pressed="false" class="cursor-pointer rounded-lg px-3 py-1.5 text-sm font-medium opacity-70 aria-pressed:bg-amber-400 aria-pressed:text-amber-950 aria-pressed:opacity-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-500">Theo máy</button>
+					</div>
+				</header>
+				<ul data-rooms aria-label="Danh sách phòng" class="flex gap-4"></ul>
+				<button type="button" data-all-off class="mt-8 cursor-pointer rounded-lg bg-slate-900 px-4 py-2 text-sm font-semibold text-white group-data-[theme=dark]:bg-slate-100 group-data-[theme=dark]:text-slate-900 disabled:cursor-not-allowed disabled:opacity-40 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-500">Tắt tất cả</button>
+			</div>
+			<template data-room-template>
+				<li data-room class="w-64 shrink-0">
+					<article class="flex flex-col gap-4 rounded-2xl bg-white p-5 ring-1 ring-black/5 transition-shadow duration-300 group-data-[theme=dark]:bg-slate-800 group-data-[theme=dark]:ring-white/10 motion-reduce:transition-none">
+						<div>
+							<h2 data-name class="text-lg font-semibold"></h2>
+							<p data-status class="text-sm text-slate-500 group-data-[theme=dark]:text-slate-400"></p>
+						</div>
+						<button type="button" role="switch" aria-checked="false" data-switch class="relative h-8 w-14 shrink-0 cursor-pointer rounded-full bg-slate-300 inset-shadow-sm inset-shadow-black/30 transition-colors aria-checked:bg-amber-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-500 motion-reduce:transition-none"><span class="absolute top-1 left-1 size-6 rounded-full bg-white shadow-md transition-transform motion-reduce:transition-none"></span></button>
+						<label class="flex items-center gap-3 text-sm">
+							<span class="w-14 shrink-0">Độ sáng</span>
+							<input type="range" data-level min="10" max="100" step="5" value="60" class="min-w-0 flex-1 accent-amber-500 disabled:opacity-40" />
+							<output data-level-text class="w-10 text-right tabular-nums"></output>
+						</label>
+					</article>
+				</li>
+			</template>
+		</main>
+		<script src="script.js"></script>
+	</body>
+</html>

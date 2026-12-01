@@ -1,0 +1,250 @@
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+}
+
+button,
+input {
+	font: inherit;
+	color: inherit;
+}
+
+button {
+	background: none;
+	border: 0;
+	cursor: pointer;
+}
+
+ul {
+	list-style: none;
+}
+
+h1,
+h2 {
+	font-size: inherit;
+	font-weight: inherit;
+}
+
+.app {
+	min-height: 100vh;
+	font-family: ui-sans-serif, system-ui, sans-serif;
+	line-height: 1.5;
+	background: #f1f5f9;
+	color: #0f172a;
+	transition: background-color 150ms, color 150ms;
+}
+
+.app[data-theme="dark"] {
+	background: #0f172a;
+	color: #f1f5f9;
+}
+
+.shell {
+	margin: 0 auto;
+	max-width: 768px;
+	padding: 24px;
+}
+
+.top {
+	margin-bottom: 32px;
+	display: flex;
+	flex-wrap: wrap;
+	align-items: flex-start;
+	justify-content: space-between;
+	gap: 16px;
+}
+
+.title {
+	font-size: 24px;
+	line-height: 32px;
+	font-weight: 700;
+}
+
+.summary {
+	margin-top: 4px;
+	font-size: 14px;
+	line-height: 20px;
+	color: #64748b;
+	font-variant-numeric: tabular-nums;
+}
+
+.app[data-theme="dark"] .summary,
+.app[data-theme="dark"] .room-status {
+	color: #94a3b8;
+}
+
+.themes {
+	display: flex;
+	gap: 4px;
+	border-radius: 12px;
+	background: #e2e8f0;
+	padding: 4px;
+}
+
+.app[data-theme="dark"] .themes {
+	background: #1e293b;
+}
+
+.theme-button {
+	border-radius: 8px;
+	padding: 6px 12px;
+	font-size: 14px;
+	line-height: 20px;
+	font-weight: 500;
+	opacity: 0.7;
+}
+
+.theme-button[aria-pressed="true"] {
+	background: #fbbf24;
+	color: #451a03;
+	opacity: 1;
+}
+
+.theme-button:focus-visible,
+.switch:focus-visible,
+.all-off:focus-visible {
+	outline: 2px solid #f59e0b;
+	outline-offset: 2px;
+}
+
+.rooms {
+	margin: -24px;
+	padding: 24px;
+	display: flex;
+	gap: 16px;
+	overflow-x: auto;
+}
+
+.room {
+	width: 256px;
+	flex-shrink: 0;
+}
+
+.card {
+	display: flex;
+	flex-direction: column;
+	gap: 16px;
+	border-radius: 16px;
+	background: #ffffff;
+	padding: 20px;
+	box-shadow: 0 0 0 1px rgb(0 0 0 / 0.05), 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+	transition: box-shadow 300ms;
+}
+
+.app[data-theme="dark"] .card {
+	background: #1e293b;
+	box-shadow: 0 0 0 1px rgb(255 255 255 / 0.1), 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+}
+
+.room[data-on] .card {
+	box-shadow: 0 0 0 1px rgb(0 0 0 / 0.05), 0 10px 15px -3px color-mix(in srgb, #fbbf24 var(--glow), transparent), 0 4px 6px -4px color-mix(in srgb, #fbbf24 var(--glow), transparent);
+}
+
+.app[data-theme="dark"] .room[data-on] .card {
+	box-shadow: 0 0 0 1px rgb(255 255 255 / 0.1), 0 10px 15px -3px color-mix(in srgb, #fbbf24 var(--glow), transparent), 0 4px 6px -4px color-mix(in srgb, #fbbf24 var(--glow), transparent);
+}
+
+.room-name {
+	font-size: 18px;
+	line-height: 28px;
+	font-weight: 600;
+}
+
+.room-status {
+	font-size: 14px;
+	line-height: 20px;
+	color: #64748b;
+}
+
+.switch {
+	position: relative;
+	height: 32px;
+	width: 56px;
+	flex-shrink: 0;
+	border-radius: 9999px;
+	background: #cbd5e1;
+	box-shadow: inset 0 2px 4px rgb(0 0 0 / 0.3);
+	transition: background-color 150ms;
+}
+
+.switch[aria-checked="true"] {
+	background: #fbbf24;
+}
+
+.knob {
+	position: absolute;
+	top: 4px;
+	left: 4px;
+	width: 24px;
+	height: 24px;
+	border-radius: 9999px;
+	background: #ffffff;
+	box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+	transition: translate 150ms;
+}
+
+.room[data-on] .knob {
+	translate: 24px 0;
+}
+
+.level {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	font-size: 14px;
+	line-height: 20px;
+}
+
+.level-label {
+	width: 56px;
+	flex-shrink: 0;
+}
+
+.level-input {
+	min-width: 0;
+	flex: 1 1 0%;
+	accent-color: #f59e0b;
+}
+
+.level-input:disabled {
+	opacity: 0.4;
+}
+
+.level-text {
+	width: 40px;
+	text-align: right;
+	font-variant-numeric: tabular-nums;
+}
+
+.all-off {
+	margin-top: 32px;
+	border-radius: 8px;
+	background: #0f172a;
+	padding: 8px 16px;
+	font-size: 14px;
+	line-height: 20px;
+	font-weight: 600;
+	color: #ffffff;
+}
+
+.app[data-theme="dark"] .all-off {
+	background: #f1f5f9;
+	color: #0f172a;
+}
+
+.all-off:disabled {
+	cursor: not-allowed;
+	opacity: 0.4;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.app,
+	.card,
+	.switch,
+	.knob {
+		transition: none;
+	}
+}

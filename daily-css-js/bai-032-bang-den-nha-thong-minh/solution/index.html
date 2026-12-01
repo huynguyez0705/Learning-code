@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="vi">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>Bài 032 - Bảng đèn nhà thông minh</title>
+		<link rel="stylesheet" href="style.css" />
+	</head>
+	<body>
+		<main data-app data-theme="light" class="app">
+			<div class="shell">
+				<header class="top">
+					<div>
+						<h1 class="title">Đèn trong nhà</h1>
+						<p data-summary aria-live="polite" class="summary">Đang bật 0 / 4 đèn</p>
+					</div>
+					<div role="group" aria-label="Giao diện" class="themes">
+						<button type="button" data-theme-choice="light" aria-pressed="false" class="theme-button">Sáng</button>
+						<button type="button" data-theme-choice="dark" aria-pressed="false" class="theme-button">Tối</button>
+						<button type="button" data-theme-choice="system" aria-pressed="false" class="theme-button">Theo máy</button>
+					</div>
+				</header>
+				<ul data-rooms aria-label="Danh sách phòng" class="rooms"></ul>
+				<button type="button" data-all-off class="all-off">Tắt tất cả</button>
+			</div>
+			<template data-room-template>
+				<li data-room class="room">
+					<article class="card">
+						<div>
+							<h2 data-name class="room-name"></h2>
+							<p data-status class="room-status"></p>
+						</div>
+						<button type="button" role="switch" aria-checked="false" data-switch class="switch"><span class="knob"></span></button>
+						<label class="level">
+							<span class="level-label">Độ sáng</span>
+							<input type="range" data-level min="10" max="100" step="5" value="60" class="level-input" />
+							<output data-level-text class="level-text"></output>
+						</label>
+					</article>
+				</li>
+			</template>
+		</main>
+		<script src="script.js"></script>
+	</body>
+</html>
