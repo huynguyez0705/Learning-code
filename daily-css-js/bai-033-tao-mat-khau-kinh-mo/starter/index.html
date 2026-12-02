@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="vi">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>Bài 033 - Trình tạo mật khẩu kính mờ</title>
+		<link rel="stylesheet" href="../../build/tailwind.css" />
+	</head>
+	<body>
+		<main data-app class="relative isolate grid min-h-screen place-items-center overflow-hidden bg-slate-950 p-6 text-white">
+			<div aria-hidden="true" class="absolute -top-16 -left-16 -z-10 size-72 rounded-full bg-rose-500"></div>
+			<div aria-hidden="true" class="absolute top-1/3 -right-10 -z-10 size-64 rounded-full bg-sky-500"></div>
+			<div aria-hidden="true" class="absolute -bottom-20 left-1/4 -z-10 size-80 rounded-full bg-amber-400"></div>
+			<section data-panel class="w-full max-w-md rounded-3xl bg-slate-900/60 p-6 shadow-xl inset-ring-1 inset-ring-white/30 backdrop-blur-lg transition-[backdrop-filter] duration-500 supports-[backdrop-filter]:bg-white/10 motion-reduce:transition-none">
+				<h1 class="text-2xl font-bold">Tạo mật khẩu</h1>
+				<p class="mt-1 text-sm text-white/70">Mật khẩu chỉ nằm trong bộ nhớ của trang, tải lại là mất.</p>
+				<div class="mt-5 flex items-center gap-2 rounded-xl bg-black/30 p-3">
+					<output data-password class="min-w-0 flex-1 font-mono text-lg"></output>
+					<button type="button" data-generate class="shrink-0 cursor-pointer rounded-lg bg-white/15 px-3 py-1.5 text-sm font-semibold hover:bg-white/25 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-300">Tạo lại</button>
+					<button type="button" data-copy class="shrink-0 cursor-pointer rounded-lg bg-white/15 px-3 py-1.5 text-sm font-semibold hover:bg-white/25 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-300">Sao chép</button>
+				</div>
+				<div class="mt-4">
+					<div class="h-2 overflow-hidden rounded-full bg-white/15">
+						<div data-bar data-score="0" class="h-full w-(--pct) rounded-full bg-rose-400 transition-[width] duration-300 data-[score=1]:bg-orange-400 data-[score=2]:bg-amber-400 data-[score=3]:bg-lime-400 data-[score=4]:bg-emerald-400 motion-reduce:transition-none"></div>
+					</div>
+					<p data-strength aria-live="polite" class="mt-2 text-sm tabular-nums text-white/80">Rất yếu</p>
+				</div>
+				<form data-form class="mt-6 grid gap-4">
+					<label class="grid gap-1 text-sm">
+						<span class="flex justify-between">
+							<span>Độ dài</span>
+							<output data-length-text class="font-semibold tabular-nums">16</output>
+						</span>
+						<input type="range" name="length" data-length min="8" max="32" step="1" value="16" class="accent-amber-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-300" />
+					</label>
+					<fieldset class="text-sm">
+						<legend class="mb-2 text-white/70">Loại ký tự</legend>
+						<div class="grid grid-cols-2 gap-2">
+							<label class="flex cursor-pointer items-center gap-2"><input type="checkbox" data-group value="lower" checked class="size-4 accent-amber-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-300 disabled:cursor-not-allowed" />Chữ thường</label>
+							<label class="flex cursor-pointer items-center gap-2"><input type="checkbox" data-group value="upper" checked class="size-4 accent-amber-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-300 disabled:cursor-not-allowed" />Chữ hoa</label>
+							<label class="flex cursor-pointer items-center gap-2"><input type="checkbox" data-group value="digit" checked class="size-4 accent-amber-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-300 disabled:cursor-not-allowed" />Chữ số</label>
+							<label class="flex cursor-pointer items-center gap-2"><input type="checkbox" data-group value="symbol" class="size-4 accent-amber-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-300 disabled:cursor-not-allowed" />Ký hiệu</label>
+						</div>
+					</fieldset>
+					<label class="flex cursor-pointer items-center gap-2 text-sm"><input type="checkbox" data-similar checked class="size-4 accent-amber-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-300" />Bỏ ký tự dễ nhầm (0 O 1 l I)</label>
+				</form>
+				<p data-toast role="status" class="mt-4 h-5 text-center text-sm text-amber-300 opacity-0 transition-opacity data-show:opacity-100 motion-reduce:transition-none"></p>
+				<section class="mt-4">
+					<h2 class="text-sm font-semibold text-white/70">Gần đây</h2>
+					<p data-empty class="mt-2 text-sm text-white/50">Chưa có mật khẩu cũ.</p>
+					<ul data-history aria-label="Mật khẩu gần đây" class="mt-2 grid gap-2"></ul>
+				</section>
+			</section>
+			<template data-item-template>
+				<li data-item class="flex items-center gap-2 rounded-lg bg-black/20 px-3 py-2">
+					<span data-value class="min-w-0 flex-1 truncate font-mono text-sm transition-[filter] motion-reduce:transition-none"></span>
+					<button type="button" data-reveal aria-pressed="false" aria-label="Hiện mật khẩu" class="cursor-pointer rounded-md bg-white/15 px-2 py-1 text-xs font-semibold hover:bg-white/25 aria-pressed:bg-amber-400 aria-pressed:text-amber-950 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-300">Hiện</button>
+					<button type="button" data-copy-history aria-label="Sao chép mật khẩu cũ" class="cursor-pointer rounded-md bg-white/15 px-2 py-1 text-xs font-semibold hover:bg-white/25 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-300">Chép</button>
+				</li>
+			</template>
+		</main>
+		<script src="script.js"></script>
+	</body>
+</html>

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="vi">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>Bài 033 - Trình tạo mật khẩu kính mờ</title>
+		<link rel="stylesheet" href="style.css" />
+	</head>
+	<body>
+		<main data-app class="app">
+			<div aria-hidden="true" class="blob blob-rose"></div>
+			<div aria-hidden="true" class="blob blob-sky"></div>
+			<div aria-hidden="true" class="blob blob-amber"></div>
+			<section data-panel class="panel">
+				<h1 class="title">Tạo mật khẩu</h1>
+				<p class="hint">Mật khẩu chỉ nằm trong bộ nhớ của trang, tải lại là mất.</p>
+				<div class="result">
+					<output data-password class="password"></output>
+					<button type="button" data-generate class="button">Tạo lại</button>
+					<button type="button" data-copy class="button">Sao chép</button>
+				</div>
+				<div class="meter-block">
+					<div class="meter">
+						<div data-bar data-score="0" class="bar"></div>
+					</div>
+					<p data-strength aria-live="polite" class="strength">Rất yếu</p>
+				</div>
+				<form data-form class="form">
+					<label class="field">
+						<span class="field-head">
+							<span>Độ dài</span>
+							<output data-length-text class="length-text">16</output>
+						</span>
+						<input type="range" name="length" data-length min="8" max="32" step="1" value="16" class="range" />
+					</label>
+					<fieldset class="types">
+						<legend class="legend">Loại ký tự</legend>
+						<div class="type-grid">
+							<label class="check"><input type="checkbox" data-group value="lower" checked class="box" />Chữ thường</label>
+							<label class="check"><input type="checkbox" data-group value="upper" checked class="box" />Chữ hoa</label>
+							<label class="check"><input type="checkbox" data-group value="digit" checked class="box" />Chữ số</label>
+							<label class="check"><input type="checkbox" data-group value="symbol" class="box" />Ký hiệu</label>
+						</div>
+					</fieldset>
+					<label class="check"><input type="checkbox" data-similar checked class="box" />Bỏ ký tự dễ nhầm (0 O 1 l I)</label>
+				</form>
+				<p data-toast role="status" class="toast"></p>
+				<section class="recent">
+					<h2 class="recent-title">Gần đây</h2>
+					<p data-empty class="empty">Chưa có mật khẩu cũ.</p>
+					<ul data-history aria-label="Mật khẩu gần đây" class="history"></ul>
+				</section>
+			</section>
+			<template data-item-template>
+				<li data-item class="item">
+					<span data-value class="item-value"></span>
+					<button type="button" data-reveal aria-pressed="false" aria-label="Hiện mật khẩu" class="mini-button">Hiện</button>
+					<button type="button" data-copy-history aria-label="Sao chép mật khẩu cũ" class="mini-button">Chép</button>
+				</li>
+			</template>
+		</main>
+		<script src="script.js"></script>
+	</body>
+</html>
