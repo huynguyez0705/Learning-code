@@ -26,6 +26,7 @@ Trong `daily-css-js` cần có thêm:
 
 ## Danh sách bài
 
+- [Bài 034: Sách ảnh du lịch lật trang, fetch JSON, async/await và history.pushState](bai-034-sach-anh-lat-trang/bai-034-sach-anh-lat-trang.md)
 - [Bài 033: Trình tạo mật khẩu kính mờ, crypto.getRandomValues, clipboard và backdrop-hue-rotate](bai-033-tao-mat-khau-kinh-mo/bai-033-tao-mat-khau-kinh-mo.md)
 - [Bài 032: Bảng đèn nhà thông minh, matchMedia, localStorage và bóng phát sáng](bai-032-bang-den-nha-thong-minh/bai-032-bang-den-nha-thong-minh.md)
 - [Bài 031: Karaoke lời bài hát, requestAnimationFrame, performance.now và chữ gradient](bai-031-karaoke-loi-bai-hat/bai-031-karaoke-loi-bai-hat.md)

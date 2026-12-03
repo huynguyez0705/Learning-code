@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="vi">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>Bài 034 - Sách ảnh lật trang</title>
+		<link rel="stylesheet" href="../../build/tailwind.css" />
+	</head>
+	<body>
+		<main data-app data-state="loading" class="group flex min-h-screen flex-col items-center gap-6 bg-slate-900 p-6 text-white">
+			<header class="text-center">
+				<h1 class="text-2xl font-bold">Sổ ảnh Đà Lạt</h1>
+				<p data-status role="status" class="mt-1 text-sm text-slate-300 tabular-nums">Đang tải sách...</p>
+			</header>
+			<div data-error role="alert" class="hidden items-center gap-3 rounded-lg bg-rose-500/20 px-4 py-3 text-rose-100 group-data-[state=error]:flex">
+				<p data-error-text></p>
+				<button type="button" data-retry class="cursor-pointer rounded-lg bg-amber-400 px-4 py-2 font-semibold text-amber-950 hover:bg-amber-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-200 disabled:cursor-not-allowed disabled:opacity-40">Thử lại</button>
+			</div>
+			<div class="w-full max-w-lg perspective-distant">
+				<div data-book class="relative aspect-[4/3] w-full"></div>
+			</div>
+			<nav aria-label="Lật trang" class="flex gap-3">
+				<button type="button" data-prev disabled class="cursor-pointer rounded-lg bg-amber-400 px-4 py-2 font-semibold text-amber-950 hover:bg-amber-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-200 disabled:cursor-not-allowed disabled:opacity-40">← Trang trước</button>
+				<button type="button" data-next disabled class="cursor-pointer rounded-lg bg-amber-400 px-4 py-2 font-semibold text-amber-950 hover:bg-amber-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-200 disabled:cursor-not-allowed disabled:opacity-40">Trang sau →</button>
+			</nav>
+			<template data-sheet-template>
+				<article data-sheet class="absolute top-0 left-1/2 h-full w-1/2 origin-left transform-3d transition-transform duration-700 motion-reduce:transition-none data-turned:-rotate-y-180">
+					<section data-face="front" class="absolute inset-0 flex flex-col gap-2 overflow-hidden rounded-r-xl bg-amber-50 p-4 text-slate-800 ring-1 ring-slate-900/10 backface-hidden">
+						<div data-photo class="h-24 shrink-0 rounded-lg bg-linear-to-br from-slate-300 to-slate-500 data-[tone=amber]:from-amber-300 data-[tone=amber]:to-orange-500 data-[tone=emerald]:from-emerald-300 data-[tone=emerald]:to-teal-600 data-[tone=rose]:from-rose-300 data-[tone=rose]:to-pink-600 data-[tone=sky]:from-sky-300 data-[tone=sky]:to-sky-600"></div>
+						<h2 data-title class="text-base font-bold"></h2>
+						<p data-text class="text-sm leading-relaxed"></p>
+						<span data-number class="mt-auto text-xs text-slate-500 tabular-nums"></span>
+					</section>
+					<section data-face="back" class="absolute inset-0 flex rotate-y-180 flex-col gap-2 overflow-hidden rounded-l-xl bg-amber-50 p-4 text-slate-800 ring-1 ring-slate-900/10 backface-hidden">
+						<div data-photo class="h-24 shrink-0 rounded-lg bg-linear-to-br from-slate-300 to-slate-500 data-[tone=amber]:from-amber-300 data-[tone=amber]:to-orange-500 data-[tone=emerald]:from-emerald-300 data-[tone=emerald]:to-teal-600 data-[tone=rose]:from-rose-300 data-[tone=rose]:to-pink-600 data-[tone=sky]:from-sky-300 data-[tone=sky]:to-sky-600"></div>
+						<h2 data-title class="text-base font-bold"></h2>
+						<p data-text class="text-sm leading-relaxed"></p>
+						<span data-number class="mt-auto text-xs text-slate-500 tabular-nums"></span>
+					</section>
+				</article>
+			</template>
+		</main>
+		<script src="script.js"></script>
+	</body>
+</html>

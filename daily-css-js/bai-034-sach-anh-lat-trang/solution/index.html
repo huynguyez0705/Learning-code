@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="vi">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>Bài 034 - Sách ảnh lật trang</title>
+		<link rel="stylesheet" href="style.css" />
+	</head>
+	<body>
+		<main data-app data-state="loading" class="app">
+			<header class="header">
+				<h1 class="title">Sổ ảnh Đà Lạt</h1>
+				<p data-status role="status" class="status">Đang tải sách...</p>
+			</header>
+			<div data-error role="alert" class="error">
+				<p data-error-text class="error-text"></p>
+				<button type="button" data-retry class="button">Thử lại</button>
+			</div>
+			<div class="stage">
+				<div data-book class="book"></div>
+			</div>
+			<nav aria-label="Lật trang" class="controls">
+				<button type="button" data-prev disabled class="button">← Trang trước</button>
+				<button type="button" data-next disabled class="button">Trang sau →</button>
+			</nav>
+			<template data-sheet-template>
+				<article data-sheet class="sheet">
+					<section data-face="front" class="face face-front">
+						<div data-photo class="photo"></div>
+						<h2 data-title class="face-title"></h2>
+						<p data-text class="face-text"></p>
+						<span data-number class="face-number"></span>
+					</section>
+					<section data-face="back" class="face face-back">
+						<div data-photo class="photo"></div>
+						<h2 data-title class="face-title"></h2>
+						<p data-text class="face-text"></p>
+						<span data-number class="face-number"></span>
+					</section>
+				</article>
+			</template>
+		</main>
+		<script src="script.js"></script>
+	</body>
+</html>

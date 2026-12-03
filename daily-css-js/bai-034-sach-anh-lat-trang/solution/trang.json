@@ -1,0 +1,24 @@
+{
+	"cacTo": [
+		{
+			"truoc": { "tieuDe": "Đà Lạt ba ngày", "noiDung": "Sổ ảnh chuyến đi tháng mười một. Lật từng trang để xem lại.", "tone": "sky" },
+			"sau": { "tieuDe": "Lịch trình", "noiDung": "Ngày một: hồ Xuân Hương. Ngày hai: đồi chè Cầu Đất. Ngày ba: chợ đêm và cà phê sáng.", "tone": "amber" }
+		},
+		{
+			"truoc": { "tieuDe": "Hồ Xuân Hương", "noiDung": "Sáng sớm sương còn phủ mặt hồ, đạp vịt một vòng mất chừng bốn mươi phút.", "tone": "emerald" },
+			"sau": { "tieuDe": "Mẹo nhỏ", "noiDung": "Đến trước bảy giờ sáng thì ít người, ảnh đẹp hơn và không phải xếp hàng thuê xe.", "tone": "rose" }
+		},
+		{
+			"truoc": { "tieuDe": "Đồi chè Cầu Đất", "noiDung": "Những luống chè xếp thành vân cong. Nên mang áo khoác vì gió lên rất lạnh.", "tone": "emerald" },
+			"sau": { "tieuDe": "Ghi chú", "noiDung": "Đường lên dốc và nhiều khúc cua gấp, nên đi xe số hoặc thuê tài xế quen đường.", "tone": "sky" }
+		},
+		{
+			"truoc": { "tieuDe": "Cà phê sáng", "noiDung": "Quán nhỏ trên đồi, ly cà phê sữa nóng và bánh mì nướng bơ đường.", "tone": "amber" },
+			"sau": { "tieuDe": "Chi tiêu", "noiDung": "Ăn uống khoảng ba trăm nghìn mỗi ngày, thuê xe máy một trăm năm mươi nghìn.", "tone": "rose" }
+		},
+		{
+			"truoc": { "tieuDe": "Chợ đêm", "noiDung": "Sữa đậu nành nóng, bánh tráng nướng và len tay mua ở các sạp quanh chợ Âm Phủ.", "tone": "rose" },
+			"sau": { "tieuDe": "Hẹn gặp lại", "noiDung": "Hết sổ ảnh. Lần sau sẽ đi vào mùa hoa dã quỳ.", "tone": "sky" }
+		}
+	]
+}
