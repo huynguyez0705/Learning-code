@@ -1,0 +1,7 @@
+{
+	"sanPham": [
+		{ "id": "tra", "ten": "Hộp trà ô long", "file": "tra-o-long.json", "doTre": 1400 },
+		{ "id": "banh", "ten": "Hộp bánh quy", "file": "banh-quy.json", "doTre": 200 },
+		{ "id": "qua", "ten": "Hộp quà", "file": "hop-qua.json", "doTre": 800 }
+	]
+}

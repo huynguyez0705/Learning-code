@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="vi">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>Bài 035 - Hộp sản phẩm 3D</title>
+		<link rel="stylesheet" href="../../build/tailwind.css" />
+	</head>
+	<body>
+		<main data-app data-state="loading" class="group flex min-h-screen flex-col items-center gap-5 bg-zinc-900 p-6 text-white">
+			<header class="text-center">
+				<h1 class="text-2xl font-bold">Xưởng bao bì</h1>
+				<p data-status role="status" class="mt-1 text-sm text-slate-300">Đang tải danh sách...</p>
+			</header>
+			<div data-error role="alert" class="hidden items-center gap-3 rounded-lg bg-rose-500/20 px-4 py-3 text-rose-100 group-data-[state=error]:flex">
+				<p data-error-text></p>
+				<button type="button" data-retry class="cursor-pointer rounded-lg bg-teal-400 px-4 py-2 font-semibold text-teal-950 hover:bg-teal-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-200">Thử lại</button>
+			</div>
+			<nav data-products aria-label="Sản phẩm" class="flex flex-wrap justify-center gap-2"></nav>
+			<div data-stage class="flex h-80 w-full max-w-md items-center justify-center transition-opacity group-data-[state=loading]:opacity-30 group-data-[state=error]:hidden perspective-midrange motion-reduce:transition-none">
+				<div data-box class="group/box relative h-(--h) w-(--w) transform-3d rotate-x-(--rx) rotate-y-(--ry) transition-transform duration-700 motion-reduce:transition-none">
+					<section data-face="truoc" class="absolute inset-0 m-auto flex h-(--h) w-(--w) flex-col gap-1 overflow-hidden bg-slate-200 p-3 text-slate-800 brightness-100 transform-[translateZ(var(--hd))] group-data-[tone=amber]/box:bg-amber-200 group-data-[tone=emerald]/box:bg-emerald-200 group-data-[tone=rose]/box:bg-rose-200">
+						<h2 data-title class="text-sm font-bold"></h2>
+						<p data-text class="text-xs leading-snug"></p>
+					</section>
+					<section data-face="sau" class="absolute inset-0 m-auto flex h-(--h) w-(--w) flex-col gap-1 overflow-hidden bg-slate-200 p-3 text-slate-800 brightness-75 transform-[rotateY(180deg)_translateZ(var(--hd))] group-data-[tone=amber]/box:bg-amber-200 group-data-[tone=emerald]/box:bg-emerald-200 group-data-[tone=rose]/box:bg-rose-200">
+						<h2 data-title class="text-sm font-bold"></h2>
+						<p data-text class="text-xs leading-snug"></p>
+					</section>
+					<section data-face="phai" class="absolute inset-0 m-auto flex h-(--h) w-(--d) flex-col gap-1 overflow-hidden bg-slate-200 p-3 text-slate-800 brightness-90 transform-[rotateY(90deg)_translateZ(var(--hw))] group-data-[tone=amber]/box:bg-amber-200 group-data-[tone=emerald]/box:bg-emerald-200 group-data-[tone=rose]/box:bg-rose-200">
+						<h2 data-title class="text-sm font-bold"></h2>
+						<p data-text class="text-xs leading-snug"></p>
+					</section>
+					<section data-face="trai" class="absolute inset-0 m-auto flex h-(--h) w-(--d) flex-col gap-1 overflow-hidden bg-slate-200 p-3 text-slate-800 brightness-80 transform-[rotateY(-90deg)_translateZ(var(--hw))] group-data-[tone=amber]/box:bg-amber-200 group-data-[tone=emerald]/box:bg-emerald-200 group-data-[tone=rose]/box:bg-rose-200">
+						<h2 data-title class="text-sm font-bold"></h2>
+						<p data-text class="text-xs leading-snug"></p>
+					</section>
+					<section data-face="tren" class="absolute inset-0 flex w-(--w) flex-col gap-1 overflow-hidden bg-slate-200 p-3 text-slate-800 brightness-110 group-data-[tone=amber]/box:bg-amber-200 group-data-[tone=emerald]/box:bg-emerald-200 group-data-[tone=rose]/box:bg-rose-200">
+						<h2 data-title class="text-sm font-bold"></h2>
+						<p data-text class="text-xs leading-snug"></p>
+					</section>
+					<section data-face="duoi" class="absolute inset-0 flex w-(--w) flex-col gap-1 overflow-hidden bg-slate-200 p-3 text-slate-800 brightness-60 group-data-[tone=amber]/box:bg-amber-200 group-data-[tone=emerald]/box:bg-emerald-200 group-data-[tone=rose]/box:bg-rose-200">
+						<h2 data-title class="text-sm font-bold"></h2>
+						<p data-text class="text-xs leading-snug"></p>
+					</section>
+				</div>
+			</div>
+			<p data-info class="text-sm text-slate-300 tabular-nums"></p>
+			<nav data-views aria-label="Mặt hộp" class="flex flex-wrap justify-center gap-2">
+				<button type="button" data-view="truoc" aria-pressed="true" class="cursor-pointer rounded-full bg-zinc-700 px-3 py-1 text-sm font-semibold hover:bg-zinc-600 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-200 aria-pressed:bg-teal-400 aria-pressed:text-teal-950">Trước</button>
+				<button type="button" data-view="phai" aria-pressed="false" class="cursor-pointer rounded-full bg-zinc-700 px-3 py-1 text-sm font-semibold hover:bg-zinc-600 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-200 aria-pressed:bg-teal-400 aria-pressed:text-teal-950">Phải</button>
+				<button type="button" data-view="sau" aria-pressed="false" class="cursor-pointer rounded-full bg-zinc-700 px-3 py-1 text-sm font-semibold hover:bg-zinc-600 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-200 aria-pressed:bg-teal-400 aria-pressed:text-teal-950">Sau</button>
+				<button type="button" data-view="trai" aria-pressed="false" class="cursor-pointer rounded-full bg-zinc-700 px-3 py-1 text-sm font-semibold hover:bg-zinc-600 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-200 aria-pressed:bg-teal-400 aria-pressed:text-teal-950">Trái</button>
+				<button type="button" data-view="tren" aria-pressed="false" class="cursor-pointer rounded-full bg-zinc-700 px-3 py-1 text-sm font-semibold hover:bg-zinc-600 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-200 aria-pressed:bg-teal-400 aria-pressed:text-teal-950">Trên</button>
+				<button type="button" data-view="duoi" aria-pressed="false" class="cursor-pointer rounded-full bg-zinc-700 px-3 py-1 text-sm font-semibold hover:bg-zinc-600 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-200 aria-pressed:bg-teal-400 aria-pressed:text-teal-950">Dưới</button>
+			</nav>
+			<label class="flex items-center gap-3 text-sm text-slate-300">
+				Vị trí mắt
+				<input type="range" data-eye min="0" max="100" value="50" class="accent-teal-400" />
+			</label>
+			<template data-product-template>
+				<button type="button" data-product aria-pressed="false" class="cursor-pointer rounded-full bg-zinc-700 px-4 py-2 text-sm font-semibold hover:bg-zinc-600 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-200 aria-pressed:bg-teal-400 aria-pressed:text-teal-950"></button>
+			</template>
+		</main>
+		<script src="script.js"></script>
+	</body>
+</html>

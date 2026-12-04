@@ -1,0 +1,15 @@
+{
+	"ten": "Hộp trà ô long",
+	"rong": 8,
+	"cao": 12,
+	"sau": 6,
+	"tone": "emerald",
+	"mat": {
+		"truoc": { "tieuDe": "Trà ô long", "noiDung": "Sấy nhẹ, thơm mùi hoa lan." },
+		"sau": { "tieuDe": "Thành phần", "noiDung": "Một trăm phần trăm lá trà ô long, không chất bảo quản." },
+		"phai": { "tieuDe": "Hạn dùng", "noiDung": "24 tháng kể từ ngày sản xuất." },
+		"trai": { "tieuDe": "Cách pha", "noiDung": "3 g trà, nước 90 độ, hãm 2 phút." },
+		"tren": { "tieuDe": "Mở nắp", "noiDung": "Nhấc nắp theo chiều mũi tên." },
+		"duoi": { "tieuDe": "Đóng gói", "noiDung": "Nhà máy Bảo Lộc, lô 07." }
+	}
+}

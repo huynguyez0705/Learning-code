@@ -1,0 +1,15 @@
+{
+	"ten": "Hộp bánh quy",
+	"rong": 18,
+	"cao": 5,
+	"sau": 12,
+	"tone": "amber",
+	"mat": {
+		"truoc": { "tieuDe": "Bánh quy bơ", "noiDung": "Mười hai chiếc, nướng sáng nay." },
+		"sau": { "tieuDe": "Thành phần", "noiDung": "Bột mì, bơ lạt, đường, trứng gà, vani." },
+		"phai": { "tieuDe": "Bảo quản", "noiDung": "Nơi khô ráo, dưới 25 độ." },
+		"trai": { "tieuDe": "Dị ứng", "noiDung": "Có trứng, sữa và gluten." },
+		"tren": { "tieuDe": "Quà tặng", "noiDung": "Dán thiệp ở nắp hộp." },
+		"duoi": { "tieuDe": "Lô sản xuất", "noiDung": "Lò số 3, ca sáng." }
+	}
+}

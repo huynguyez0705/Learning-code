@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="vi">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>Bài 035 - Hộp sản phẩm 3D</title>
+		<link rel="stylesheet" href="style.css" />
+	</head>
+	<body>
+		<main data-app data-state="loading" class="app">
+			<header class="header">
+				<h1 class="title">Xưởng bao bì</h1>
+				<p data-status role="status" class="status">Đang tải danh sách...</p>
+			</header>
+			<div data-error role="alert" class="error">
+				<p data-error-text></p>
+				<button type="button" data-retry class="retry">Thử lại</button>
+			</div>
+			<nav data-products aria-label="Sản phẩm" class="chips"></nav>
+			<div data-stage class="stage">
+				<div data-box class="box">
+					<section data-face="truoc" class="face face-front">
+						<h2 data-title class="face-title"></h2>
+						<p data-text class="face-text"></p>
+					</section>
+					<section data-face="sau" class="face face-back">
+						<h2 data-title class="face-title"></h2>
+						<p data-text class="face-text"></p>
+					</section>
+					<section data-face="phai" class="face face-right">
+						<h2 data-title class="face-title"></h2>
+						<p data-text class="face-text"></p>
+					</section>
+					<section data-face="trai" class="face face-left">
+						<h2 data-title class="face-title"></h2>
+						<p data-text class="face-text"></p>
+					</section>
+					<section data-face="tren" class="face face-top">
+						<h2 data-title class="face-title"></h2>
+						<p data-text class="face-text"></p>
+					</section>
+					<section data-face="duoi" class="face face-bottom">
+						<h2 data-title class="face-title"></h2>
+						<p data-text class="face-text"></p>
+					</section>
+				</div>
+			</div>
+			<p data-info class="info"></p>
+			<nav data-views aria-label="Mặt hộp" class="chips">
+				<button type="button" data-view="truoc" aria-pressed="true" class="chip small">Trước</button>
+				<button type="button" data-view="phai" aria-pressed="false" class="chip small">Phải</button>
+				<button type="button" data-view="sau" aria-pressed="false" class="chip small">Sau</button>
+				<button type="button" data-view="trai" aria-pressed="false" class="chip small">Trái</button>
+				<button type="button" data-view="tren" aria-pressed="false" class="chip small">Trên</button>
+				<button type="button" data-view="duoi" aria-pressed="false" class="chip small">Dưới</button>
+			</nav>
+			<label class="eye">
+				Vị trí mắt
+				<input type="range" data-eye min="0" max="100" value="50" class="eye-range" />
+			</label>
+			<template data-product-template>
+				<button type="button" data-product aria-pressed="false" class="chip"></button>
+			</template>
+		</main>
+		<script src="script.js"></script>
+	</body>
+</html>

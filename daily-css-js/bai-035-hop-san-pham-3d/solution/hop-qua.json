@@ -1,0 +1,15 @@
+{
+	"ten": "Hộp quà",
+	"rong": 10,
+	"cao": 10,
+	"sau": 10,
+	"tone": "rose",
+	"mat": {
+		"truoc": { "tieuDe": "Quà cho bạn", "noiDung": "Mở chậm thôi nhé." },
+		"sau": { "tieuDe": "Lời nhắn", "noiDung": "Chúc bạn một tuần vui." },
+		"phai": { "tieuDe": "Từ", "noiDung": "Một người bạn cũ." },
+		"trai": { "tieuDe": "Tới", "noiDung": "Chủ nhân của hộp quà." },
+		"tren": { "tieuDe": "Nơ", "noiDung": "Kéo dây ruy băng." },
+		"duoi": { "tieuDe": "Mẹo", "noiDung": "Giữ hộp để cắm bút." }
+	}
+}
