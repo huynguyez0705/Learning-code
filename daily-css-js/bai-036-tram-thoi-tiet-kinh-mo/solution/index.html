@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>Bài 036 - Trạm thời tiết kính mờ</title>
+		<link rel="stylesheet" href="style.css" />
+	</head>
+	<body>
+		<div class="scene" aria-hidden="true">
+			<span class="orb orb-a"></span>
+			<span class="orb orb-b"></span>
+			<span class="orb orb-c"></span>
+		</div>
+		<main data-app data-state="loading" class="app">
+			<header class="header">
+				<div>
+					<h1 class="title">Trạm thời tiết</h1>
+					<p data-status role="status" class="status">Đang tải danh sách...</p>
+				</div>
+				<button type="button" data-reload-all class="button">Tải lại tất cả</button>
+			</header>
+			<div data-error role="alert" class="error">
+				<p data-error-text></p>
+				<button type="button" data-retry class="button">Thử lại</button>
+			</div>
+			<ul data-grid class="grid"></ul>
+			<template data-card-template>
+				<li data-card data-state="loading" class="card">
+					<div class="tilt">
+						<div class="glass">
+							<div aria-hidden="true" class="sheen"></div>
+							<div class="body">
+								<h2 data-name class="name"></h2>
+								<p data-wait class="wait">Đang tải...</p>
+								<div data-content class="content">
+									<p data-temp class="temp"></p>
+									<p data-desc class="desc"></p>
+									<p data-detail class="detail"></p>
+									<ol tabindex="0" aria-label="Dự báo theo giờ" class="hours">
+										<li class="hour">
+											<span data-time class="hour-time"></span>
+											<span data-value class="hour-value"></span>
+										</li>
+										<li class="hour">
+											<span data-time class="hour-time"></span>
+											<span data-value class="hour-value"></span>
+										</li>
+										<li class="hour">
+											<span data-time class="hour-time"></span>
+											<span data-value class="hour-value"></span>
+										</li>
+										<li class="hour">
+											<span data-time class="hour-time"></span>
+											<span data-value class="hour-value"></span>
+										</li>
+										<li class="hour">
+											<span data-time class="hour-time"></span>
+											<span data-value class="hour-value"></span>
+										</li>
+										<li class="hour">
+											<span data-time class="hour-time"></span>
+											<span data-value class="hour-value"></span>
+										</li>
+									</ol>
+								</div>
+								<div data-fail class="fail">
+									<p data-fail-text class="fail-text"></p>
+								</div>
+								<button type="button" data-reload class="button small">Làm mới</button>
+							</div>
+						</div>
+					</div>
+				</li>
+			</template>
+		</main>
+		<script src="script.js"></script>
+	</body>
+</html>

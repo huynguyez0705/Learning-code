@@ -1,0 +1,15 @@
+{
+	"tone": "violet",
+	"nhietDo": 25,
+	"camGiac": 27,
+	"moTa": "Mưa nhỏ rải rác",
+	"doAm": 91,
+	"gio": [
+		{ "gio": "14:00", "nhietDo": 25 },
+		{ "gio": "15:00", "nhietDo": 25 },
+		{ "gio": "16:00", "nhietDo": 24 },
+		{ "gio": "17:00", "nhietDo": 24 },
+		{ "gio": "18:00", "nhietDo": 23 },
+		{ "gio": "19:00", "nhietDo": 23 }
+	]
+}

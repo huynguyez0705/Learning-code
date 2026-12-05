@@ -1,0 +1,8 @@
+{
+	"thanhPho": [
+		{ "id": "ha-noi", "ten": "Hà Nội", "file": "ha-noi.json", "doTre": 400 },
+		{ "id": "hue", "ten": "Huế", "file": "hue.json", "doTre": 1200 },
+		{ "id": "da-nang", "ten": "Đà Nẵng", "file": "da-nang.json", "doTre": 700 },
+		{ "id": "sai-gon", "ten": "TP. Hồ Chí Minh", "file": "sai-gon.json", "doTre": 4500 }
+	]
+}

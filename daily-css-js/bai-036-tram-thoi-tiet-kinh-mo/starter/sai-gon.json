@@ -1,0 +1,15 @@
+{
+	"tone": "amber",
+	"nhietDo": 33,
+	"camGiac": 38,
+	"moTa": "Nắng gắt, oi bức",
+	"doAm": 61,
+	"gio": [
+		{ "gio": "14:00", "nhietDo": 34 },
+		{ "gio": "15:00", "nhietDo": 34 },
+		{ "gio": "16:00", "nhietDo": 32 },
+		{ "gio": "17:00", "nhietDo": 31 },
+		{ "gio": "18:00", "nhietDo": 29 },
+		{ "gio": "19:00", "nhietDo": 28 }
+	]
+}

@@ -1,0 +1,15 @@
+{
+	"tone": "sky",
+	"nhietDo": 22,
+	"camGiac": 21,
+	"moTa": "Se lạnh, nhiều mây",
+	"doAm": 82,
+	"gio": [
+		{ "gio": "14:00", "nhietDo": 23 },
+		{ "gio": "15:00", "nhietDo": 23 },
+		{ "gio": "16:00", "nhietDo": 22 },
+		{ "gio": "17:00", "nhietDo": 21 },
+		{ "gio": "18:00", "nhietDo": 20 },
+		{ "gio": "19:00", "nhietDo": 19 }
+	]
+}
