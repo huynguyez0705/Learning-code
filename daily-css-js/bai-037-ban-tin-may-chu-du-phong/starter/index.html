@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="vi">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>Bài 037: Bản tin khu phố</title>
+	<link rel="stylesheet" href="../../build/tailwind.css" />
+</head>
+<body class="min-h-screen bg-linear-to-br from-slate-900 via-indigo-950 to-slate-900 text-slate-100">
+	<main class="group/app mx-auto max-w-3xl px-4 py-8" data-app data-state="loading">
+		<header class="sticky top-0 z-10 -mx-4 mb-6 rounded-b-2xl bg-slate-900/60 p-4 ring-1 ring-white/15 backdrop-blur-md">
+			<h1 class="text-3xl font-bold text-white">Bản tin khu phố</h1>
+			<p class="mt-1 text-sm text-slate-300" data-status role="status" aria-live="polite">Đang hỏi 3 máy chủ cùng lúc...</p>
+			<form class="mt-4 flex flex-wrap items-center justify-between gap-3" data-controls>
+				<fieldset class="flex flex-wrap items-center gap-2">
+					<legend class="sr-only">Chuyên mục</legend>
+					<label class="cursor-pointer rounded-full bg-white/10 px-4 py-1.5 text-sm font-semibold text-white ring-1 ring-white/20 transition-colors hover:ring-white/50 motion-reduce:transition-none has-[:checked]:bg-sky-400 has-[:checked]:text-slate-900 has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-offset-2 has-[:focus-visible]:outline-sky-300"><input type="radio" name="chuyen-muc" value="tat-ca" checked /><span>Tất cả</span></label>
+					<label class="cursor-pointer rounded-full bg-white/10 px-4 py-1.5 text-sm font-semibold text-white ring-1 ring-white/20 transition-colors hover:ring-white/50 motion-reduce:transition-none has-[:checked]:bg-sky-400 has-[:checked]:text-slate-900 has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-offset-2 has-[:focus-visible]:outline-sky-300"><input type="radio" name="chuyen-muc" value="giao-thong" /><span>Giao thông</span></label>
+					<label class="cursor-pointer rounded-full bg-white/10 px-4 py-1.5 text-sm font-semibold text-white ring-1 ring-white/20 transition-colors hover:ring-white/50 motion-reduce:transition-none"><input type="radio" name="chuyen-muc" value="thoi-tiet" /><span>Thời tiết</span></label>
+					<label class="cursor-pointer rounded-full bg-white/10 px-4 py-1.5 text-sm font-semibold text-white ring-1 ring-white/20 transition-colors hover:ring-white/50 motion-reduce:transition-none"><input type="radio" name="chuyen-muc" value="su-kien" /><span>Sự kiện</span></label>
+				</fieldset>
+				<div class="flex items-center gap-3">
+					<label class="flex items-center gap-2 text-sm text-slate-300">Giới hạn chờ
+						<select class="rounded-lg bg-slate-800 px-2 py-1 text-white ring-1 ring-white/20 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-300" name="gioi-han" data-limit>
+							<option value="1000">1 giây</option>
+							<option value="2000" selected>2 giây</option>
+							<option value="4000">4 giây</option>
+						</select>
+					</label>
+					<button class="rounded-full bg-sky-400 px-4 py-1.5 text-sm font-semibold text-slate-900 transition-colors hover:bg-sky-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-300 motion-reduce:transition-none" type="button" data-reload>Tải lại</button>
+				</div>
+			</form>
+		</header>
+		<section class="hidden rounded-2xl bg-rose-500/15 p-5 ring-1 ring-rose-400/40 group-data-[state=error]/app:block" data-error role="alert">
+			<h2 class="text-lg font-semibold text-rose-200" data-error-title>Không tải được bản tin</h2>
+			<ul class="mt-3 mb-4 space-y-1 text-sm text-rose-100" data-error-list></ul>
+			<button class="rounded-full bg-rose-500 px-4 py-1.5 text-sm font-semibold text-white transition-colors hover:bg-rose-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-300 motion-reduce:transition-none" type="button" data-retry>Thử lại</button>
+		</section>
+		<ul class="hidden gap-4 group-data-[state=loading]/app:grid sm:grid-cols-2" data-skeleton aria-hidden="true">
+			<li class="h-32 rounded-2xl bg-white/10 ring-1 ring-white/15 animate-pulse motion-reduce:animate-none"></li>
+			<li class="h-32 rounded-2xl bg-white/10 ring-1 ring-white/15 animate-pulse motion-reduce:animate-none"></li>
+			<li class="h-32 rounded-2xl bg-white/10 ring-1 ring-white/15"></li>
+		</ul>
+		<ul class="hidden gap-4 group-data-[state=ready]/app:grid sm:grid-cols-2" data-grid></ul>
+	</main>
+	<template data-card-template>
+		<li class="flex flex-col gap-2 rounded-2xl bg-white/10 p-5 shadow-lg ring-1 ring-white/15 backdrop-blur-md" data-card>
+			<span class="self-start rounded-full bg-white/15 px-2.5 py-0.5 text-xs font-semibold tracking-wide text-white uppercase data-[tone=giao-thong]:bg-amber-300/30 data-[tone=su-kien]:bg-emerald-300/30 data-[tone=thoi-tiet]:bg-sky-300/30" data-tag></span>
+			<h2 class="text-lg font-semibold text-white" data-title></h2>
+			<p class="line-clamp-2 text-sm text-slate-300" data-summary></p>
+			<p class="mt-auto text-xs text-slate-400 tabular-nums"><time data-time></time></p>
+		</li>
+	</template>
+	<template data-error-item-template>
+		<li></li>
+	</template>
+	<script src="script.js"></script>
+</body>
+</html>

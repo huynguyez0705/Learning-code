@@ -1,0 +1,11 @@
+{
+	"capNhat": "07:30",
+	"tin": [
+		{ "id": 1, "chuyenMuc": "giao-thong", "tieuDe": "Cầu vượt ngã tư chợ thông xe trở lại", "tomTat": "Sau hai tuần sửa mặt cầu, các làn xe máy đã được mở lại từ sáng nay, các làn ô tô mở vào cuối tuần.", "gio": "06:45" },
+		{ "id": 2, "chuyenMuc": "thoi-tiet", "tieuDe": "Chiều nay có mưa rào cục bộ", "tomTat": "Nhiệt độ cao nhất 31 độ, khả năng mưa rào từ 15 giờ đến 17 giờ ở khu vực phía đông.", "gio": "06:10" },
+		{ "id": 3, "chuyenMuc": "su-kien", "tieuDe": "Hội chợ sách cuối tuần ở nhà văn hoá", "tomTat": "Hơn 40 gian hàng giảm giá đến 30 phần trăm, có khu đọc sách miễn phí cho trẻ em.", "gio": "05:55" },
+		{ "id": 4, "chuyenMuc": "giao-thong", "tieuDe": "Cấm xe tải nặng giờ cao điểm trên đường ven sông", "tomTat": "Từ thứ Hai tuần sau, xe tải trên 5 tấn không được vào đường ven sông từ 6 giờ đến 9 giờ sáng.", "gio": "05:30" },
+		{ "id": 5, "chuyenMuc": "su-kien", "tieuDe": "Giải chạy bộ gây quỹ học bổng", "tomTat": "Cự ly 5 và 10 kilômét, xuất phát lúc 5 giờ 30 sáng Chủ nhật tại công viên trung tâm.", "gio": "05:10" },
+		{ "id": 6, "chuyenMuc": "thoi-tiet", "tieuDe": "Không khí khô, chỉ số tia cực tím cao", "tomTat": "Nên đội mũ và dùng kem chống nắng khi ra ngoài từ 10 giờ đến 14 giờ.", "gio": "04:50" }
+	]
+}

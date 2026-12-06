@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="vi">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>Bài 037: Bản tin khu phố</title>
+	<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+	<main class="app" data-app data-state="loading">
+		<header class="topbar">
+			<h1>Bản tin khu phố</h1>
+			<p class="status" data-status role="status" aria-live="polite">Đang hỏi 3 máy chủ cùng lúc...</p>
+			<form class="controls" data-controls>
+				<fieldset class="chips">
+					<legend class="visually-hidden">Chuyên mục</legend>
+					<label class="chip"><input class="chip-input" type="radio" name="chuyen-muc" value="tat-ca" checked /><span>Tất cả</span></label>
+					<label class="chip"><input class="chip-input" type="radio" name="chuyen-muc" value="giao-thong" /><span>Giao thông</span></label>
+					<label class="chip"><input class="chip-input" type="radio" name="chuyen-muc" value="thoi-tiet" /><span>Thời tiết</span></label>
+					<label class="chip"><input class="chip-input" type="radio" name="chuyen-muc" value="su-kien" /><span>Sự kiện</span></label>
+				</fieldset>
+				<div class="actions">
+					<label class="limit">Giới hạn chờ
+						<select class="select" name="gioi-han" data-limit>
+							<option value="1000">1 giây</option>
+							<option value="2000" selected>2 giây</option>
+							<option value="4000">4 giây</option>
+						</select>
+					</label>
+					<button class="button" type="button" data-reload>Tải lại</button>
+				</div>
+			</form>
+		</header>
+		<section class="error" data-error role="alert">
+			<h2 class="error-title" data-error-title>Không tải được bản tin</h2>
+			<ul class="error-list" data-error-list></ul>
+			<button class="button danger" type="button" data-retry>Thử lại</button>
+		</section>
+		<ul class="grid skeleton-grid" data-skeleton aria-hidden="true">
+			<li class="skeleton"></li>
+			<li class="skeleton"></li>
+			<li class="skeleton"></li>
+		</ul>
+		<ul class="grid news-grid" data-grid></ul>
+	</main>
+	<template data-card-template>
+		<li class="card" data-card>
+			<span class="tag" data-tag></span>
+			<h2 class="card-title" data-title></h2>
+			<p class="card-summary" data-summary></p>
+			<p class="card-time"><time data-time></time></p>
+		</li>
+	</template>
+	<template data-error-item-template>
+		<li class="error-item"></li>
+	</template>
+	<script src="script.js"></script>
+</body>
+</html>

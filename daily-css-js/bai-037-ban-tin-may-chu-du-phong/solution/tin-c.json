@@ -1,0 +1,9 @@
+{
+	"capNhat": "06:50",
+	"tin": [
+		{ "id": 1, "chuyenMuc": "giao-thong", "tieuDe": "Cầu vượt ngã tư chợ sắp thông xe", "tomTat": "Đơn vị thi công cho biết các làn xe máy sẽ mở lại trong sáng nay.", "gio": "06:00" },
+		{ "id": 2, "chuyenMuc": "thoi-tiet", "tieuDe": "Dự báo chiều có mưa", "tomTat": "Nhiệt độ cao nhất khoảng 31 độ, có thể mưa rào vào buổi chiều.", "gio": "05:40" },
+		{ "id": 3, "chuyenMuc": "su-kien", "tieuDe": "Hội chợ sách cuối tuần", "tomTat": "Nhiều gian hàng giảm giá, có khu đọc sách cho trẻ em.", "gio": "05:20" },
+		{ "id": 4, "chuyenMuc": "giao-thong", "tieuDe": "Hạn chế xe tải nặng trên đường ven sông", "tomTat": "Quy định mới bắt đầu áp dụng từ tuần sau trong khung giờ cao điểm buổi sáng.", "gio": "05:00" }
+	]
+}
