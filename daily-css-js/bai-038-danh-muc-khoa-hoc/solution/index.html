@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="vi">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>Bài 038: Danh mục khoá học</title>
+	<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+	<main class="app" data-app data-state="loading">
+		<header class="topbar">
+			<h1>Danh mục khoá học</h1>
+			<p class="status" data-status role="status" aria-live="polite">Đang tải danh mục...</p>
+			<form class="controls" data-controls novalidate>
+				<input class="search" type="search" name="q" placeholder="Tìm khoá học..." aria-label="Tìm khoá học" autocomplete="off" />
+				<fieldset class="chips">
+					<legend class="visually-hidden">Cấp độ</legend>
+					<label class="chip"><input class="chip-input" type="checkbox" name="cap" value="co-ban" /><span>Cơ bản</span></label>
+					<label class="chip"><input class="chip-input" type="checkbox" name="cap" value="trung-cap" /><span>Trung cấp</span></label>
+					<label class="chip"><input class="chip-input" type="checkbox" name="cap" value="nang-cao" /><span>Nâng cao</span></label>
+				</fieldset>
+			</form>
+		</header>
+		<section class="error" data-error role="alert">Không tải được danh mục khoá học. Hãy chạy qua máy chủ cục bộ rồi tải lại trang.</section>
+		<p class="empty" data-empty hidden>Không có khoá nào khớp bộ lọc.</p>
+		<ul class="grid" data-grid></ul>
+	</main>
+	<div class="backdrop" data-backdrop></div>
+	<aside class="drawer" data-drawer role="dialog" aria-modal="true" aria-labelledby="drawer-title" inert>
+		<button class="close" type="button" data-close aria-label="Đóng chi tiết">×</button>
+		<p class="tag" data-drawer-tag></p>
+		<h2 id="drawer-title" data-drawer-title></h2>
+		<p class="teacher" data-drawer-teacher></p>
+		<p class="desc" data-drawer-desc></p>
+		<dl class="facts">
+			<div><dt>Học phí</dt><dd data-drawer-price></dd></div>
+			<div><dt>Thời lượng</dt><dd data-drawer-hours></dd></div>
+		</dl>
+	</aside>
+	<template data-card-template>
+		<li class="card" data-card>
+			<div class="thumb" data-thumb></div>
+			<div class="card-body">
+				<h2 data-title></h2>
+				<p class="teacher" data-teacher></p>
+				<p class="price" data-price></p>
+			</div>
+			<div class="card-actions">
+				<button class="button" type="button" data-detail>Chi tiết</button>
+				<div class="share" data-share>
+					<button class="button ghost" type="button" data-share-toggle aria-expanded="false">Chia sẻ</button>
+					<div class="share-menu" data-share-menu>
+						<p class="share-label">Liên kết dẫn thẳng tới khoá này</p>
+						<a class="share-link" href="." data-link></a>
+					</div>
+				</div>
+			</div>
+		</li>
+	</template>
+	<script src="script.js"></script>
+</body>
+</html>

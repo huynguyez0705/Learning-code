@@ -1,0 +1,12 @@
+{
+	"khoaHoc": [
+		{ "id": 1, "ten": "HTML từ con số không", "cap": "co-ban", "gia": 290000, "gio": 6, "ngayRa": "2026-01-15", "giangVien": "Lê Minh Châu", "moTa": "Làm quen thẻ, thuộc tính, biểu mẫu và cách dựng một trang đủ cấu trúc, dễ đọc bằng trình đọc màn hình." },
+		{ "id": 2, "ten": "CSS Flexbox và Grid", "cap": "co-ban", "gia": 390000, "gio": 8, "ngayRa": "2026-03-02", "giangVien": "Phạm Quốc Bảo", "moTa": "Bố cục một chiều và hai chiều, căn lề, khoảng cách, cùng những lỗi co giãn hay gặp nhất." },
+		{ "id": 3, "ten": "JavaScript thuần cho người mới", "cap": "co-ban", "gia": 490000, "gio": 12, "ngayRa": "2026-05-20", "giangVien": "Nguyễn Thu Hà", "moTa": "Biến, hàm, mảng, DOM và sự kiện qua các bài tập nhỏ làm xong trong một buổi tối." },
+		{ "id": 4, "ten": "Thiết kế giao diện bằng utility class", "cap": "trung-cap", "gia": 590000, "gio": 10, "ngayRa": "2026-08-11", "giangVien": "Phạm Quốc Bảo", "moTa": "Biến thể trạng thái, nhóm có tên, giá trị tuỳ ý và cách đọc CSS do công cụ sinh ra." },
+		{ "id": 5, "ten": "DOM và sự kiện nâng cao", "cap": "trung-cap", "gia": 690000, "gio": 9, "ngayRa": "2026-09-04", "giangVien": "Nguyễn Thu Hà", "moTa": "Uỷ quyền sự kiện, template, quản lý focus và trạng thái giao diện bằng thuộc tính data." },
+		{ "id": 6, "ten": "Fetch, Promise và async/await", "cap": "trung-cap", "gia": 750000, "gio": 11, "ngayRa": "2026-10-18", "giangVien": "Trần Đức Anh", "moTa": "Gọi dữ liệu, xử lý lỗi, chạy song song, huỷ yêu cầu và giữ giao diện không bị nháy sai." },
+		{ "id": 7, "ten": "Hoạt ảnh 3D bằng CSS", "cap": "nang-cao", "gia": 890000, "gio": 14, "ngayRa": "2026-11-05", "giangVien": "Lê Minh Châu", "moTa": "Perspective, transform-3d, lật thẻ, khối hộp và các cái bẫy khiến cảnh 3D bị ép phẳng." },
+		{ "id": 8, "ten": "Tối ưu hiệu năng giao diện", "cap": "nang-cao", "gia": 1190000, "gio": 16, "ngayRa": "2026-11-28", "giangVien": "Trần Đức Anh", "moTa": "Đo bằng DevTools, giảm layout thrashing, tải trì hoãn và giữ 60 khung hình mỗi giây." }
+	]
+}

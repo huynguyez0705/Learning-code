@@ -26,6 +26,7 @@ Trong `daily-css-js` cần có thêm:
 
 ## Danh sách bài
 
+- [Bài 038: Danh mục khoá học, địa chỉ URL làm nguồn sự thật](bai-038-danh-muc-khoa-hoc/bai-038-danh-muc-khoa-hoc.md)
 - [Bài 037: Bản tin khu phố, Promise.any và AbortSignal](bai-037-ban-tin-may-chu-du-phong/bai-037-ban-tin-may-chu-du-phong.md)
 - [Bài 036: Trạm thời tiết kính mờ, Promise.allSettled và Promise.race](bai-036-tram-thoi-tiet-kinh-mo/bai-036-tram-thoi-tiet-kinh-mo.md)
 - [Bài 035: Hộp sản phẩm 3D, AbortController và Promise.all](bai-035-hop-san-pham-3d/bai-035-hop-san-pham-3d.md)

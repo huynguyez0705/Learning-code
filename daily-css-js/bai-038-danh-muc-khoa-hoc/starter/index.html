@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="vi">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>Bài 038: Danh mục khoá học</title>
+	<link rel="stylesheet" href="../../build/tailwind.css" />
+</head>
+<body class="min-h-screen bg-slate-50 text-slate-800">
+	<main class="group/app mx-auto max-w-5xl px-4 py-8" data-app data-state="loading">
+		<header class="sticky top-0 z-10 -mx-4 mb-6 rounded-b-2xl bg-white/80 p-4 shadow-md ring-1 ring-slate-200 backdrop-blur-md">
+			<h1 class="text-3xl font-bold text-slate-900">Danh mục khoá học</h1>
+			<p class="mt-1 text-sm text-slate-500" data-status role="status" aria-live="polite">Đang tải danh mục...</p>
+			<form class="mt-4 flex flex-wrap items-center gap-3" data-controls novalidate>
+				<input class="w-full min-w-0 rounded-full bg-white px-4 py-2 text-sm ring-1 ring-slate-300 placeholder:text-slate-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-500" type="search" name="q" placeholder="Tìm khoá học..." aria-label="Tìm khoá học" autocomplete="off" />
+				<fieldset class="flex flex-wrap items-center gap-2">
+					<legend class="sr-only">Cấp độ</legend>
+					<label class="cursor-pointer rounded-full bg-white px-4 py-1.5 text-sm font-semibold text-slate-700 ring-1 ring-slate-300 transition-colors hover:ring-teal-400 motion-reduce:transition-none has-[:checked]:bg-teal-600 has-[:checked]:text-white has-[:checked]:ring-teal-600 has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-offset-2 has-[:focus-visible]:outline-teal-500"><input class="sr-only" type="checkbox" name="cap" value="co-ban" /><span>Cơ bản</span></label>
+					<label class="cursor-pointer rounded-full bg-white px-4 py-1.5 text-sm font-semibold text-slate-700 ring-1 ring-slate-300 transition-colors hover:ring-teal-400 motion-reduce:transition-none has-[:checked]:bg-teal-600 has-[:checked]:text-white has-[:checked]:ring-teal-600 has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-offset-2 has-[:focus-visible]:outline-teal-500"><input class="sr-only" type="checkbox" name="cap" value="trung-cap" /><span>Trung cấp</span></label>
+					<label class="cursor-pointer rounded-full bg-white px-4 py-1.5 text-sm font-semibold text-slate-700 ring-1 ring-slate-300 transition-colors hover:ring-teal-400 motion-reduce:transition-none has-[:checked]:bg-teal-600 has-[:checked]:text-white has-[:checked]:ring-teal-600 has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-offset-2 has-[:focus-visible]:outline-teal-500"><input class="sr-only" type="checkbox" name="cap" value="nang-cao" /><span>Nâng cao</span></label>
+				</fieldset>
+			</form>
+		</header>
+		<section class="hidden rounded-2xl bg-rose-50 p-5 text-rose-700 ring-1 ring-rose-200 group-data-[state=error]/app:block" data-error role="alert">Không tải được danh mục khoá học. Hãy chạy qua máy chủ cục bộ rồi tải lại trang.</section>
+		<p class="rounded-2xl bg-white p-6 text-center text-slate-500 ring-1 ring-slate-200" data-empty hidden>Không có khoá nào khớp bộ lọc.</p>
+		<ul class="grid gap-4 sm:grid-cols-2 md:grid-cols-3" data-grid></ul>
+	</main>
+	<div class="invisible fixed inset-0 z-30 bg-slate-900/40 opacity-0 transition-opacity motion-reduce:transition-none data-open:visible data-open:opacity-100" data-backdrop></div>
+	<aside class="fixed inset-y-0 right-0 z-40 w-full max-w-md overflow-y-auto bg-white p-6 shadow-2xl transition-transform duration-300 motion-reduce:transition-none" data-drawer role="dialog" aria-modal="true" aria-labelledby="drawer-title" inert>
+		<button class="absolute top-4 right-4 rounded-full bg-slate-100 px-3 py-1 text-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-500" type="button" data-close aria-label="Đóng chi tiết">×</button>
+		<p class="inline rounded-full bg-teal-100 px-2.5 py-0.5 text-xs font-semibold tracking-wide text-teal-800 uppercase" data-drawer-tag></p>
+		<h2 class="mt-3 text-2xl font-bold text-slate-900" id="drawer-title" data-drawer-title></h2>
+		<p class="mt-1 text-sm text-slate-500" data-drawer-teacher></p>
+		<p class="mt-4 text-slate-700" data-drawer-desc></p>
+		<dl class="mt-6 grid grid-cols-2 gap-3">
+			<div class="rounded-xl bg-slate-50 p-3 ring-1 ring-slate-200"><dt class="text-xs text-slate-500">Học phí</dt><dd class="font-semibold text-slate-900 tabular-nums" data-drawer-price></dd></div>
+			<div class="rounded-xl bg-slate-50 p-3 ring-1 ring-slate-200"><dt class="text-xs text-slate-500">Thời lượng</dt><dd class="font-semibold text-slate-900 tabular-nums" data-drawer-hours></dd></div>
+		</dl>
+	</aside>
+	<template data-card-template>
+		<li class="relative flex flex-col overflow-hidden rounded-2xl bg-white shadow-md ring-1 ring-slate-200" data-card>
+			<div class="h-24 bg-linear-to-br from-teal-400 to-emerald-600 data-[cap=nang-cao]:from-rose-400 data-[cap=nang-cao]:to-orange-500 data-[cap=trung-cap]:from-sky-400 data-[cap=trung-cap]:to-indigo-600" data-thumb></div>
+			<div class="flex flex-1 flex-col gap-1 p-4">
+				<h2 class="text-lg font-semibold text-slate-900" data-title></h2>
+				<p class="text-sm text-slate-500" data-teacher></p>
+				<p class="mt-2 font-semibold text-teal-700 tabular-nums" data-price></p>
+			</div>
+			<div class="flex items-center justify-between gap-2 p-4">
+				<button class="rounded-full bg-teal-600 px-4 py-1.5 text-sm font-semibold text-white transition-colors hover:bg-teal-500 motion-reduce:transition-none focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-500" type="button" data-detail>Chi tiết</button>
+				<div class="group/share relative" data-share>
+					<button class="rounded-full px-4 py-1.5 text-sm font-semibold text-slate-700 ring-1 ring-slate-300 transition-colors hover:ring-teal-400 motion-reduce:transition-none focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-500" type="button" data-share-toggle aria-expanded="false">Chia sẻ</button>
+					<div class="invisible w-56 rounded-xl bg-white p-3 text-sm opacity-0 shadow-lg ring-1 ring-slate-200 transition-opacity motion-reduce:transition-none group-data-open/share:visible group-data-open/share:opacity-100" data-share-menu>
+						<p class="text-xs text-slate-500">Liên kết dẫn thẳng tới khoá này</p>
+						<a class="mt-1 block font-semibold break-all text-teal-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-500" href="." data-link></a>
+					</div>
+				</div>
+			</div>
+		</li>
+	</template>
+	<script src="script.js"></script>
+</body>
+</html>
